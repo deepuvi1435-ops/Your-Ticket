@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "449939196168",
+    "project_id": "yourticket-29d51",
+    "storage_bucket": "yourticket-29d51.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:449939196168:android:e84f4d83ff3b27eebc44bd",
+        "android_client_info": {
+          "package_name": "com.yourticket"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpBJBq79-r7coXxht9NXwJchPhejoQ6aA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
